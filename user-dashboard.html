@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>RentEasy | User dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="user-dashboard.css">
+  </head>
+  <body>
+    <header class="site-header"><div class="nav-wrap">
+      <a class="brand" href="index.html"><span class="brand-icon">r</span><span>rent<span class="brand-accent">easy</span></span></a>
+      <nav><a href="browse.html">Browse</a><a href="owner-dashboard.html">Owner dashboard</a><a class="btn small" href="index.html">Home</a></nav>
+    </div></header>
+    <main class="page-wrap dashboard">
+      <section class="welcome-row"><div><span class="eyebrow">YOUR RENTEASY SPACE</span><h1>User dashboard</h1><p>Track your rental requests and saved items.</p></div><a class="btn" href="browse.html">Find a rental →</a></section>
+      <section class="stats-grid">
+        <article class="stat-card"><span>Active rentals</span><strong>1</strong><small>Currently in progress</small></article>
+        <article class="stat-card"><span>Waiting for owner</span><strong id="pending-count">1</strong><small>Request awaiting a reply</small></article>
+        <article class="stat-card"><span>Saved items</span><strong>2</strong><small>In your wishlist</small></article>
+      </section>
+      <section class="panel"><div class="panel-heading"><div><span class="eyebrow">BOOKINGS</span><h2>My rental requests</h2></div></div>
+        <div class="booking-row"><img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=300&q=80" alt="Camera"><div class="row-copy"><b>Mirrorless camera kit</b><span>Chennai · 12–14 Dec 2026</span><small>₹2,400 rent · ₹3,600 refundable deposit</small></div><span class="status accepted">Confirmed</span></div>
+        <div class="booking-row" id="pending-request"><img src="https://images.unsplash.com/photo-1532298229144-0ec0c57515c7?auto=format&fit=crop&w=300&q=80" alt="Mountain bike"><div class="row-copy"><b>Mountain bike</b><span>Bengaluru · 20–21 Dec 2026</span><small>₹1,000 rent · ₹1,500 refundable deposit</small></div><span class="status pending" id="request-status">Waiting for owner</span><button class="text-button" id="cancel-request">Cancel request</button></div>
+      </section>
+      <section class="panel"><div class="panel-heading"><div><span class="eyebrow">WISHLIST</span><h2>Saved for later</h2></div><a class="text-link" href="browse.html">Browse more →</a></div>
+        <div class="items-grid">
+          <article class="item-card"><img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=700&q=80" alt="Sofa bed"><div><small>Furniture · Kochi</small><h3>Folding sofa bed</h3><b>₹400 <small>/ day</small></b></div></article>
+          <article class="item-card"><img src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc?auto=format&fit=crop&w=700&q=80" alt="Speakers"><div><small>Event supplies · Chennai</small><h3>PA speaker pair</h3><b>₹1,500 <small>/ day</small></b></div></article>
+        </div>
+      </section>
+    </main>
+    <script src="user-dashboard.js"></script>
+  </body>
+</html>
